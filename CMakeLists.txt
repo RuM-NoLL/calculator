@@ -23,7 +23,7 @@
 add_executable (calculator "calculator.cpp" "calculator.h" "test_calc.cpp" "main.cpp")
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
-  set_property(TARGET calculator PROPERTY CXX_STANDARD 20)
+  set_property(TARGET calculator PROPERTY CXX_STANDARD 17)
 endif()
 
 # TODO: Добавьте тесты и целевые объекты, если это необходимо.
